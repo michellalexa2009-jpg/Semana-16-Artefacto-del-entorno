@@ -1,0 +1,9 @@
+REPORTE FINAL DE PRODUCCION RURAL
+----------------------------------
+Registros analizados: 1680
+Total general producido: 206215.08
+
+Mayor resultado por finca y producto:
+Finca: Monte Verde
+Producto: maiz
+Total: 18486.85
